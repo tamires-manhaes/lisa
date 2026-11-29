@@ -1,0 +1,6 @@
+# Node dependencies only (SPEC §5).
+# Python projects resolve with uv (pyproject.toml + uv.lock); firmware uses pio.
+# They live under apps/ and packages/ too, but declare no package.json.
+packages:
+  - 'apps/*'
+  - 'packages/*'
