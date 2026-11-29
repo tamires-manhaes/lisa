@@ -1,0 +1,12 @@
+# Vendor / generated trees shared configs never format.
+node_modules/
+.nx/
+dist/
+.next/
+.turbo/
+.pio/
+coverage/
+whisper.cpp/
+modelos/
+certs/
+pnpm-lock.yaml

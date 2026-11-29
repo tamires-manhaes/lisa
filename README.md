@@ -1,4 +1,6 @@
-# lisa
+# L.I.S.A.
+
+**Local Ingress, Speech & Application** — the repo is `lisa`, the acronym is L.I.S.A.
 
 [![CI](https://github.com/tamires-manhaes/lisa/actions/workflows/ci.yml/badge.svg)](https://github.com/tamires-manhaes/lisa/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -7,7 +9,7 @@
 
 ## What it is
 
-**lisa** is the test pilot for [pepper.ai](https://github.com/tamires-manhaes) — a local voice assistant under construction. After a major pivot (2026-11-27) it validates the full cycle *"hardware capture → local transcription → use of the text"*:
+**lisa** (L.I.S.A. — *Local Ingress, Speech & Application*) is the test pilot for [pepper.ai](https://github.com/tamires-manhaes) — a local voice assistant under construction. After a major pivot (2026-11-27) it validates the full cycle *"hardware capture → local transcription → use of the text"*:
 
 1. **ESP32 recorder** (firmware app): I2S mic (INMP441), 3 buttons (**Record / Pause / Stop**), ST7735 mini TFT showing status + waveform + elapsed time; spools audio to LittleFS and uploads the 16 kHz mono WAV to the server on Stop
 2. **lisa-server** (Python/FastAPI): orchestrates a background worker that runs the **whisper.cpp binary** (`large-v3-turbo`, Metal) on the recording; stores sessions in SQLite
